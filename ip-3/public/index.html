@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - Smart Waste System</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container login-form card">
+      <h2>Smart Waste Login</h2>
+      <form id="loginForm">
+        <div>
+          <label for="username">Username</label>
+          <input type="text" id="username" required placeholder="e.g. staff1" />
+        </div>
+        <div>
+          <label for="password">Password</label>
+          <input type="password" id="password" required />
+        </div><br />
+        <div>
+        <button type="submit" id="loginButton">Login</button>
+        </div>
+      </form>
+
+      <p id="message" style="color:#ef5350; font-weight: bold; text-align: center; margin-top: 15px;"></p>
+    </div>
+
+    <script>
+      const usersKey = "wm_users";
+      const defaultUsers = [
+        { id: 1, username: "admin", password: "admin123", role: "Admin" },
+        { id: 2, username: "staff1", password: "staff123", role: "Staff" },
+      ];
+
+      if (!localStorage.getItem(usersKey)) {
+        localStorage.setItem(usersKey, JSON.stringify(defaultUsers));
+      }
+
+      document.getElementById("loginForm").addEventListener("submit", (e) => {
+        e.preventDefault();
+
+        const username = document.getElementById("username").value.trim();
+        const password = document.getElementById("password").value;
+        const users = JSON.parse(localStorage.getItem(usersKey)) || [];
+        const foundUser = users.find(
+          (u) => u.username === username && u.password === password
+        );
+
+        if (foundUser) {
+          const user = {
+            id: foundUser.id,
+            username: foundUser.username,
+            role: foundUser.role,
+          };
+          localStorage.setItem("user", JSON.stringify(user));
+          window.location.href = "dashboard.html";
+          return;
+        }
+
+        document.getElementById("message").innerText = "Invalid credentials";
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,197 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 3 /Kids [ 5 0 R 7 0 R 9 0 R ] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 3028 >>
+stream
+BT
+/F1 11 Tf
+1 0 0 1 50 792 Tm (Project Report for Presentation) Tj
+1 0 0 1 50 777 Tm () Tj
+1 0 0 1 50 762 Tm (- Project Title) Tj
+1 0 0 1 50 747 Tm (Smart Waste Segregation Monitoring System \(Frontend-Only Prototype\)) Tj
+1 0 0 1 50 732 Tm () Tj
+1 0 0 1 50 717 Tm (- Team and Academic Context) Tj
+1 0 0 1 50 702 Tm (- Program: B.Tech / Undergraduate) Tj
+1 0 0 1 50 687 Tm (- Domain: Smart Campus, Sustainability, Waste Management) Tj
+1 0 0 1 50 672 Tm (- Project Type: Web application prototype) Tj
+1 0 0 1 50 657 Tm () Tj
+1 0 0 1 50 642 Tm (- Abstract) Tj
+1 0 0 1 50 627 Tm (The Smart Waste Segregation Monitoring System is a browser-based web application designed to) Tj
+1 0 0 1 50 612 Tm (improve waste collection practices in college campuses. The system allows users to log waste) Tj
+1 0 0 1 50 597 Tm (data by location and category, monitor fill levels of bins, generate alerts for near-full/full) Tj
+1 0 0 1 50 582 Tm (bins, and visualize waste trends through charts.) Tj
+1 0 0 1 50 567 Tm (This version is implemented without a backend server. All data is stored locally in the browser) Tj
+1 0 0 1 50 552 Tm (using localStorage, making it easy to run, demo, and evaluate without deployment complexity.) Tj
+1 0 0 1 50 537 Tm () Tj
+1 0 0 1 50 522 Tm (- Problem Statement) Tj
+1 0 0 1 50 507 Tm (Campus waste collection is often manual and schedule-based, which causes:) Tj
+1 0 0 1 50 492 Tm (- Bin overflows before collection time) Tj
+1 0 0 1 50 477 Tm (- Inefficient staff movement and effort) Tj
+1 0 0 1 50 462 Tm (- Poor segregation tracking by waste category) Tj
+1 0 0 1 50 447 Tm (- Lack of actionable data for administration) Tj
+1 0 0 1 50 432 Tm () Tj
+1 0 0 1 50 417 Tm (- Objectives) Tj
+1 0 0 1 50 402 Tm (- Digitize waste entry and monitoring for campus bins) Tj
+1 0 0 1 50 387 Tm (- Track waste by category \(Bio-degradable, Plastic, Paper, Metal\)) Tj
+1 0 0 1 50 372 Tm (- Provide alerting when bins become nearly full or full) Tj
+1 0 0 1 50 357 Tm (- Offer an admin capability to add/manage bins) Tj
+1 0 0 1 50 342 Tm (- Present summary insights using visual charts) Tj
+1 0 0 1 50 327 Tm (- Maintain persistence without backend infrastructure) Tj
+1 0 0 1 50 312 Tm () Tj
+1 0 0 1 50 297 Tm (- Scope of the Current Prototype) Tj
+1 0 0 1 50 282 Tm (Included) Tj
+1 0 0 1 50 267 Tm (- Login with role-based behavior \(Admin/Staff\)) Tj
+1 0 0 1 50 252 Tm (- Bin status overview) Tj
+1 0 0 1 50 237 Tm (- Waste record logging) Tj
+1 0 0 1 50 222 Tm (- Alert generation logic) Tj
+1 0 0 1 50 207 Tm (- Recent activity table) Tj
+1 0 0 1 50 192 Tm (- Category-wise chart visualization \(Chart.js\)) Tj
+1 0 0 1 50 177 Tm (- Local data persistence \(localStorage\)) Tj
+1 0 0 1 50 162 Tm (- Data backup utilities \(Export/Import JSON, Reset\)) Tj
+1 0 0 1 50 147 Tm () Tj
+1 0 0 1 50 132 Tm (Not Included) Tj
+1 0 0 1 50 117 Tm (- Cloud database) Tj
+1 0 0 1 50 102 Tm (- Multi-device synchronization) Tj
+1 0 0 1 50 87 Tm (- Real-time IoT sensor integration) Tj
+1 0 0 1 50 72 Tm (- Notification channels \(SMS/Email/Push\)) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 2570 >>
+stream
+BT
+/F1 11 Tf
+1 0 0 1 50 792 Tm () Tj
+1 0 0 1 50 777 Tm (- Technology Stack) Tj
+1 0 0 1 50 762 Tm (- HTML5) Tj
+1 0 0 1 50 747 Tm (- CSS3) Tj
+1 0 0 1 50 732 Tm (- JavaScript \(Vanilla\)) Tj
+1 0 0 1 50 717 Tm (- Chart.js \(for dashboard chart\)) Tj
+1 0 0 1 50 702 Tm (- Browser localStorage \(for persistence\)) Tj
+1 0 0 1 50 687 Tm () Tj
+1 0 0 1 50 672 Tm (- System Architecture \(Current\)) Tj
+1 0 0 1 50 657 Tm (This project follows a single-tier client-side architecture:) Tj
+1 0 0 1 50 642 Tm () Tj
+1 0 0 1 50 627 Tm (- User interacts with web pages \(index.html, dashboard.html\)) Tj
+1 0 0 1 50 612 Tm (- JavaScript handles validation, business rules, and UI updates) Tj
+1 0 0 1 50 597 Tm (- Data is stored and retrieved from browser localStorage) Tj
+1 0 0 1 50 582 Tm () Tj
+1 0 0 1 50 567 Tm (No backend server or external database is used in this version.) Tj
+1 0 0 1 50 552 Tm () Tj
+1 0 0 1 50 537 Tm (- Functional Modules) Tj
+1 0 0 1 50 522 Tm (9.1 Authentication Module) Tj
+1 0 0 1 50 507 Tm (- Checks credentials from locally stored users list) Tj
+1 0 0 1 50 492 Tm (- Stores active session user in localStorage \(user key\)) Tj
+1 0 0 1 50 477 Tm (- Redirects unauthorized users to login page) Tj
+1 0 0 1 50 462 Tm () Tj
+1 0 0 1 50 447 Tm (9.2 Bin Management Module \(Admin\)) Tj
+1 0 0 1 50 432 Tm (- Add new bin location and capacity) Tj
+1 0 0 1 50 417 Tm (- Update bin list dynamically on dashboard) Tj
+1 0 0 1 50 402 Tm () Tj
+1 0 0 1 50 387 Tm (9.3 Waste Logging Module) Tj
+1 0 0 1 50 372 Tm (- Select bin, category, and weight) Tj
+1 0 0 1 50 357 Tm (- Validate user input) Tj
+1 0 0 1 50 342 Tm (- Save record with timestamp and user reference) Tj
+1 0 0 1 50 327 Tm () Tj
+1 0 0 1 50 312 Tm (9.4 Alert Engine) Tj
+1 0 0 1 50 297 Tm (- If fill reaches 80%: status becomes Nearly Full) Tj
+1 0 0 1 50 282 Tm (- If fill reaches/exceeds capacity: status becomes Full and unread alert is generated) Tj
+1 0 0 1 50 267 Tm () Tj
+1 0 0 1 50 252 Tm (9.5 Visualization and Reporting) Tj
+1 0 0 1 50 237 Tm (- Pie chart of waste by category) Tj
+1 0 0 1 50 222 Tm (- Recent activity table of last records) Tj
+1 0 0 1 50 207 Tm (- Active alerts panel) Tj
+1 0 0 1 50 192 Tm () Tj
+1 0 0 1 50 177 Tm (9.6 Backup and Restore Module) Tj
+1 0 0 1 50 162 Tm (- Export all stored data as JSON file) Tj
+1 0 0 1 50 147 Tm (- Import JSON to restore previous state) Tj
+1 0 0 1 50 132 Tm (- Reset local bins/logs/alerts for clean demos) Tj
+1 0 0 1 50 117 Tm () Tj
+1 0 0 1 50 102 Tm (- Data Model \(Local Storage Keys\)) Tj
+1 0 0 1 50 87 Tm (- wm_users) Tj
+1 0 0 1 50 72 Tm (- wm_bins) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 2591 >>
+stream
+BT
+/F1 11 Tf
+1 0 0 1 50 792 Tm (- wm_records) Tj
+1 0 0 1 50 777 Tm (- wm_alerts) Tj
+1 0 0 1 50 762 Tm (- user \(current logged-in session\)) Tj
+1 0 0 1 50 747 Tm () Tj
+1 0 0 1 50 732 Tm (- Demo Flow for Presentation) Tj
+1 0 0 1 50 717 Tm (- Open login page and sign in as Admin) Tj
+1 0 0 1 50 702 Tm (- Show dashboard with bins, chart, alerts, and recent activity) Tj
+1 0 0 1 50 687 Tm (- Add a new bin \(Admin feature\)) Tj
+1 0 0 1 50 672 Tm (- Log waste entry and show status change) Tj
+1 0 0 1 50 657 Tm (- Trigger a full bin and show alert creation) Tj
+1 0 0 1 50 642 Tm (- Logout and login again to prove data persistence) Tj
+1 0 0 1 50 627 Tm (- Export backup JSON and optionally import it back) Tj
+1 0 0 1 50 612 Tm () Tj
+1 0 0 1 50 597 Tm (- Key Outcomes) Tj
+1 0 0 1 50 582 Tm (- Built a complete waste-monitoring workflow without backend dependency) Tj
+1 0 0 1 50 567 Tm (- Demonstrated role-based operations and alert-driven monitoring) Tj
+1 0 0 1 50 552 Tm (- Achieved persistent data in browser for practical demonstrations) Tj
+1 0 0 1 50 537 Tm (- Improved visibility into waste trends through chart and logs) Tj
+1 0 0 1 50 522 Tm () Tj
+1 0 0 1 50 507 Tm (- Limitations) Tj
+1 0 0 1 50 492 Tm (- Data is browser-specific \(not shared across devices automatically\)) Tj
+1 0 0 1 50 477 Tm (- Clearing browser storage removes data unless exported) Tj
+1 0 0 1 50 462 Tm (- Security is limited for production usage \(client-side authentication\)) Tj
+1 0 0 1 50 447 Tm (- Scalability is limited compared to server-database architecture) Tj
+1 0 0 1 50 432 Tm () Tj
+1 0 0 1 50 417 Tm (- Future Enhancements) Tj
+1 0 0 1 50 402 Tm (- Add backend API \(Node.js/Express or similar\)) Tj
+1 0 0 1 50 387 Tm (- Use database \(MySQL/PostgreSQL/SQLite\) for centralized persistence) Tj
+1 0 0 1 50 372 Tm (- Integrate IoT sensors for automatic bin fill updates) Tj
+1 0 0 1 50 357 Tm (- Add route optimization for collection staff) Tj
+1 0 0 1 50 342 Tm (- Add advanced analytics dashboard and monthly reporting) Tj
+1 0 0 1 50 327 Tm (- Implement secure authentication and role management) Tj
+1 0 0 1 50 312 Tm () Tj
+1 0 0 1 50 297 Tm (- Conclusion) Tj
+1 0 0 1 50 282 Tm (The project successfully demonstrates a practical, low-cost smart waste monitoring solution for) Tj
+1 0 0 1 50 267 Tm (campus use. The frontend-only architecture makes the system easy to deploy and present while) Tj
+1 0 0 1 50 252 Tm (proving the core concept: data-driven waste segregation and collection management. The) Tj
+1 0 0 1 50 237 Tm (prototype is a strong base for future full-stack and IoT-enabled expansion.) Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 8 0 R >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000135 00000 n 
+0000000205 00000 n 
+0000003285 00000 n 
+0000003411 00000 n 
+0000006033 00000 n 
+0000006159 00000 n 
+0000008802 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+8928
+%%EOF

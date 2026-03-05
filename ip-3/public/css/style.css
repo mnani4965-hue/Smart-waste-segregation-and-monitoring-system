@@ -1,0 +1,189 @@
+/* Vibrant Dark Mode - Modern and Premium */
+:root {
+    --primary-gradient: linear-gradient(135deg, #4caf50 0%, #2e7d32 100%);
+    --accent-color: #66bb6a;
+    --secondary-color: #1a1a1a;
+    --text-color: #f5f5f5;
+    --bg-color: #0d0d0d;
+    --card-bg: rgba(30, 30, 30, 0.7);
+    --border-color: rgba(255, 255, 255, 0.1);
+}
+
+body {
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    background-color: var(--bg-color);
+    background-image: 
+        radial-gradient(circle at 10% 20%, rgba(46, 125, 50, 0.1) 0%, transparent 20%),
+        radial-gradient(circle at 90% 80%, rgba(33, 150, 243, 0.1) 0%, transparent 20%);
+    margin: 0;
+    color: var(--text-color);
+    min-height: 100vh;
+}
+
+header {
+    background: var(--primary-gradient);
+    padding: 2rem 1rem;
+    text-align: center;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+}
+
+header h1 {
+    margin: 0;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+nav {
+    background: rgba(26, 26, 26, 0.8);
+    backdrop-filter: blur(10px);
+    padding: 15px;
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* Cool Outline Buttons for Nav */
+nav a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: 600;
+    padding: 10px 25px;
+    border: 2px solid transparent;
+    border-radius: 50px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+nav a#overview { border-color: #4caf50; color: #4caf50; }
+nav a#entry-link { border-color: #2196f3; color: #2196f3; }
+nav a#logout { border-color: #f44336; color: #f44336; }
+
+nav a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+nav a#overview:hover { background: #4caf50; color: white; }
+nav a#entry-link:hover { background: #2196f3; color: white; }
+nav a#logout:hover { background: #f44336; color: white; }
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Glassmorphism Cards */
+.card {
+    background: var(--card-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    padding: 25px;
+    border-radius: 20px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    margin-bottom: 30px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.01);
+}
+
+button {
+    background: var(--primary-gradient);
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(76, 175, 80, 0.3);
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(76, 175, 80, 0.4);
+    filter: brightness(1.1);
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    box-sizing: border-box;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--border-color);
+    color: white;
+    border-radius: 10px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+input:focus, select:focus {
+    border-color: var(--accent-color);
+}
+
+option {
+    background-color: #1a1a1a;
+    color: white;
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 10px;
+}
+
+th {
+    color: #888;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 1px;
+    padding: 0 15px;
+}
+
+td {
+    background: rgba(255, 255, 255, 0.03);
+    padding: 15px;
+}
+
+td:first-child { border-radius: 10px 0 0 10px; }
+td:last-child { border-radius: 0 10px 10px 0; }
+
+.alert-item {
+    padding: 15px;
+    background: linear-gradient(90deg, #3e2723 0%, rgba(62, 39, 35, 0.2) 100%);
+    border-left: 5px solid #f44336;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    color: #ffcdd2;
+    animation: slideIn 0.5s ease;
+}
+
+#loginButton{
+    display: block;
+    width: 50%;
+    margin: 0 auto;
+    background: var(--primary-gradient);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(76, 175, 80, 0.3);
+    
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateX(-20px); }
+    to { opacity: 1; transform: translateX(0); }
+}
